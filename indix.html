@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇 🐍</title>
+    <!-- 引用外部样式 -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <!-- 头部 -->
+        <div class="header">
+            <div class="title">
+                <span>🐍</span> 贪吃蛇
+            </div>
+            <div class="score-box">
+                <span class="label">🍎 分数</span>
+                <span class="value" id="scoreDisplay">0</span>
+            </div>
+        </div>
+
+        <!-- 画布容器 -->
+        <div class="canvas-wrap">
+            <canvas id="gameCanvas" width="500" height="500"></canvas>
+            <!-- 游戏结束遮罩 -->
+            <div class="gameover-overlay" id="gameoverOverlay">
+                <h2>💀 游戏结束</h2>
+                <p>得分: <span id="finalScore">0</span></p>
+            </div>
+        </div>
+
+        <!-- 底部控制 -->
+        <div class="controls">
+            <div class="status" id="statusText">
+                ⏳ 按 <span class="highlight">空格</span> 开始
+            </div>
+            <div class="btn-group">
+                <button class="btn btn-primary" id="restartBtn">⟳ 新游戏</button>
+                <button class="btn" id="pauseBtn">⏸ 暂停</button>
+            </div>
+        </div>
+
+        <!-- 触摸方向键（移动端） -->
+        <div class="touch-panel">
+            <div class="touch-grid">
+                <button class="touch-btn" data-dir="up">▲</button>
+                <button class="touch-btn" data-dir="left">◀</button>
+                <button class="touch-btn" data-dir="right">▶</button>
+                <button class="touch-btn" data-dir="down">▼</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引用外部 JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
