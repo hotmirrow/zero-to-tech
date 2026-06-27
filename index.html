@@ -1,59 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>贪吃蛇 🐍</title>
-    <!-- 引用外部样式 -->
-    <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+    <title>Zero to Tech · 个人主页</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/lab.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="page-shell">
+        <main class="page-content">
+          <section class="dashboard-grid">
 
-    <div class="game-wrapper">
-        <!-- 头部 -->
-        <div class="header">
-            <div class="title">
-                <span>希希芙</span> 贪吃蛇
-            </div>
-            <div class="score-box">
-                <span class="label">🍎 分数</span>
-                <span class="value" id="scoreDisplay">0</span>
-            </div>
-        </div>
+            <!-- ↓↓↓ 顶部 hero：品牌 + 导航 + 大标题 + 副标题 ↓↓↓ -->
+            <!-- 这一整块在 text-lab.html 里几乎一字不差地又抄了一遍 -->
+            <article class="hero-stage panel-full">
+              <div class="hero-topline">
+                <p class="brand-eyebrow">zero to tech</p>
+                <nav class="inline-links hero-nav">
+                  <a class="nav-link" href="index.html">个人主页</a>
+                  <a class="nav-link" href="text-lab.html">文字实验室</a>
+                </nav>
+              </div>
+              <div class="hero-copy">
+                <h1 class="hero-display">关于我</h1>
+                <p class="hero-subtitle">项目，创意，灵感，心得，我的作品</p>
+              </div>
+            </article>
+            <!-- ↑↑↑ hero 结束 ↑↑↑ -->
 
-        <!-- 画布容器 -->
-        <div class="canvas-wrap">
-            <canvas id="gameCanvas" width="500" height="500"></canvas>
-            <!-- 游戏结束遮罩 -->
-            <div class="gameover-overlay" id="gameoverOverlay">
-                <h2>💀 游戏结束</h2>
-                <p>得分: <span id="finalScore">0</span></p>
-            </div>
-        </div>
+            <article class="panel panel-full featured-work-panel card">
+              <p class="section-kicker">作品</p>
+              <p class="featured-title">文字实验室</p>
+              <p class="featured-copy">拼音和情绪，挖掘中文里的细节</p>
+              <a class="featured-link" href="text-lab.html">
+                <span class="featured-link-label">打开作品</span>
+                <span class="arrow">›</span>
+              </a>
+            </article>
 
-        <!-- 底部控制 -->
-        <div class="controls">
-            <div class="status" id="statusText">
-                ⏳ 按 <span class="highlight">空格</span> 开始
-            </div>
-            <div class="btn-group">
-                <button class="btn btn-primary" id="restartBtn">⟳ 新游戏</button>
-                <button class="btn" id="pauseBtn">⏸ 暂停</button>
-            </div>
-        </div>
+            <article class="panel panel-full identity-panel card">
+              <div class="identity-item">
+                <p class="section-kicker">座右铭</p>
+                <p class="identity-value identity-quote">已识乾坤大，尤怜草木青</p>
+              </div>
+              <div class="identity-item">
+                <p class="section-kicker">正在学习</p>
+                <p class="identity-value">零到全栈</p>
+              </div>
+            </article>
 
-        <!-- 触摸方向键（移动端） -->
-        <div class="touch-panel">
-            <div class="touch-grid">
-                <button class="touch-btn" data-dir="up">▲</button>
-                <button class="touch-btn" data-dir="left">◀</button>
-                <button class="touch-btn" data-dir="right">▶</button>
-                <button class="touch-btn" data-dir="down">▼</button>
-            </div>
-        </div>
+          </section>
+        </main>
+      </div>
     </div>
 
-    <!-- 引用外部 JavaScript -->
-    <script src="script.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@4/lib/anime.iife.min.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/score.js"></script>
+    <script src="js/nav.js"></script>
+  </body>
 </html>
